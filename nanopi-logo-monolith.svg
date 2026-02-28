@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+    <defs>
+        <!-- Electric Ultraviolet to Cool Cyan Gradient -->
+        <linearGradient id="photonic-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#8F00FF"/> <!-- Electric Ultraviolet -->
+            <stop offset="100%" stop-color="#00E5FF"/> <!-- Cool Cyan -->
+        </linearGradient>
+    </defs>
+
+    <!-- Void Black Background (Matte) -->
+    <rect width="512" height="512" rx="115" fill="#050505"/> 
+
+    <!-- The Digital Monolith: Deconstructed Pi -->
+    <g transform="translate(106, 116)">
+        
+        <!-- Top Bar: Heavy Horizontal with Tech Cut -->
+        <path d="M 0 45 L 300 45 Q 310 45 310 55 L 300 75 L 20 75 Q 0 75 0 55 Z" 
+              fill="url(#photonic-gradient)" />
+
+        <!-- Left Leg: Precision Vertical -->
+        <path d="M 65 95 L 105 95 L 105 285 Q 105 305 85 305 L 85 305 Q 65 305 65 285 Z" 
+              fill="#E0E0E0" opacity="0.9"/> <!-- Matte Silver/Titanium Finish -->
+
+        <!-- Right Leg: Dynamic Flow Curve (The "Photonic" Element) -->
+        <path d="M 195 95 L 245 95 L 245 255 Q 245 325 295 325 L 305 325 L 305 365 L 285 365 Q 195 365 195 275 Z" 
+              fill="url(#photonic-gradient)" />
+              
+    </g>
+</svg>

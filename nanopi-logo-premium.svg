@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="pi-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ff41" />
+      <stop offset="100%" stop-color="#00a8ff" />
+    </linearGradient>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur" />
+      <feColorMatrix in="blur" type="matrix" values="
+        0 0 0 0 0
+        0 1 0 0 0
+        0 0 0 0 0
+        0 0 0 0.4 0" result="coloredBlur" />
+      <feMerge>
+        <feMergeNode in="coloredBlur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="512" height="512" fill="#0a0a0a" rx="100" />
+  
+  <g filter="url(#soft-glow)">
+    <!-- The Mathematical Pi Symbol (Times New Roman style) -->
+    <path d="
+      M 166 160 
+      Q 166 120 206 120 
+      L 406 120 
+      Q 426 120 426 140 
+      Q 426 160 406 160 
+      L 386 160 
+      L 386 350 
+      Q 386 400 426 400 
+      L 436 400
+      
+      M 226 160 
+      L 226 330 
+      Q 226 370 186 370 
+      Q 166 370 166 350
+    " 
+    stroke="url(#pi-gradient)" 
+    stroke-width="50" 
+    stroke-linecap="round" 
+    stroke-linejoin="round"
+    fill="none"
+    />
+  </g>
+</svg>

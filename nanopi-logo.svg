@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="nano-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ff41" />
+      <stop offset="100%" stop-color="#00a8ff" />
+    </linearGradient>
+    <filter id="glow-effect" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="15" result="blur" />
+      <feColorMatrix in="blur" type="matrix" values="
+        0 0 0 0 0
+        0 1 0 0 0
+        0 0 0 0 0
+        0 0 0 0.6 0" result="coloredBlur" />
+      <feMerge>
+        <feMergeNode in="coloredBlur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <g filter="url(#glow-effect)">
+    <!-- Outer Ring (Nano) -->
+    <circle cx="256" cy="256" r="240" stroke="url(#nano-grad)" stroke-width="8" stroke-dasharray="60 40" opacity="0.3" transform="rotate(20 256 256)"/>
+    <circle cx="256" cy="256" r="200" stroke="url(#nano-grad)" stroke-width="4" stroke-dasharray="20 20" opacity="0.2" transform="rotate(-45 256 256)"/>
+    
+    <!-- Pi Symbol (Photonic) -->
+    <path d="
+      M 130 140
+      Q 130 100 170 100
+      L 380 100
+      Q 400 100 400 120
+      Q 400 140 380 140
+      L 360 140
+      L 360 360
+      Q 360 410 410 410
+      
+      M 190 140
+      L 190 340
+      Q 190 380 150 380
+      Q 130 380 130 360
+    " 
+    stroke="url(#nano-grad)" 
+    stroke-width="35" 
+    stroke-linecap="round" 
+    stroke-linejoin="round"
+    fill="none"
+    />
+    
+    <!-- Photonic Node -->
+    <circle cx="190" cy="140" r="10" fill="#ffffff" />
+    <circle cx="360" cy="140" r="10" fill="#ffffff" />
+  </g>
+</svg>
